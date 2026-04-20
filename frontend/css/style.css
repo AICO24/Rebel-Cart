@@ -1,0 +1,38 @@
+/* Custom overrides and nice touches that Tailwind doesn't easily cover out of the box */
+
+@layer utilities {
+    .hide-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+
+    .hide-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+}
+
+/* Remove up/down spinners on number inputs */
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type=number] {
+    -moz-appearance: textfield;
+}
+
+/* Smooth scrolling behavior */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Base transitions */
+body {
+    transition: background-color 0.3s ease;
+}
+
+/* Toast animations */
+#toast-container {
+    pointer-events: none;
+}

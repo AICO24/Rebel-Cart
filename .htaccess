@@ -1,0 +1,15 @@
+Options -Indexes
+RewriteEngine On
+
+# Let Apache handle 404 naturally to prevent relative redirect loops
+# ErrorDocument 404 /index.php
+
+# Prevent access to config files
+<Files "database.php">
+    Order Allow,Deny
+    Deny from all
+</Files>
+<Files "*.sql">
+    Order Allow,Deny
+    Deny from all
+</Files>
